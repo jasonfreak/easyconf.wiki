@@ -1,4 +1,4 @@
-目录  
+# 目录  
 [1 easyconf的诞生](https://github.com/jasonfreak/easyconf/wiki/Part.1-easyconf%E7%9A%84%E8%AF%9E%E7%94%9F)  
 [2 easyconf的设计理念](https://github.com/jasonfreak/easyconf/wiki/Part.2-easyconf%E7%9A%84%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5)  
 　　2.1 总体设计  
