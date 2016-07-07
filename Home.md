@@ -1,1 +1,19 @@
-Welcome to the easyconf wiki!
+目录  
+[1 easyconf的诞生](https://github.com/jasonfreak/easyconf/wiki/Part.1-easyconf%E7%9A%84%E8%AF%9E%E7%94%9F)  
+[2 easyconf的设计理念](https://github.com/jasonfreak/easyconf/wiki/Part.2-easyconf%E7%9A%84%E8%AE%BE%E8%AE%A1%E7%90%86%E5%BF%B5)  
+　　2.1 总体设计  
+　　2.2 细节设计  
+　　　　2.2.1 CRUD操作  
+　　　　2.2.2 即时校验  
+　　　　2.2.3 下拉框设计  
+[3 easyconf使用指南](https://github.com/jasonfreak/easyconf/wiki/Part.3-easyconf%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97)  
+　　3.1 基本步骤  
+　　3.2 表配置文件  
+　　3.3 easyconf.js的定制  
+　　　　3.3.1 语言  
+　　　　3.3.2 URL地址  
+　　　　3.3.3 自定义校验方法  
+[4 easyconf后端开发指南](https://github.com/jasonfreak/easyconf/wiki/Part.4-easyconf%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)  
+　　4.1 请求说明  
+　　4.2 返回说明  
+[5 下一步的工作](https://github.com/jasonfreak/easyconf/wiki/Part.5-%E4%B8%8B%E4%B8%80%E6%AD%A5%E7%9A%84%E5%B7%A5%E4%BD%9C)  
